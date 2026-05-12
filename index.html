@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Éclat d’Or</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header class="logo">
+    <img src="LOGO.png" alt="Logo">
+</header>
+
+<main>
+
+    <section class="banner">
+        <img src="banner.png" class="slide active">
+    </section>
+
+    <section class="subtitulo">
+        <h3>Bem-vindo à Éclat d’Or</h3>
+    </section>
+
+    <section class="joia">
+
+        <section class="item">
+            <p>Collier Lumière Royale</p>        
+            <img src="colar.jpg" alt="joia">
+            <p>Preço: R$ 7.950,00</p>
+
+            <button onclick="adicionarAoCarrinho('Collier Lumière Royale', 7950, 'colar.jpg')">
+                Adicionar ao Carrinho
+            </button>
+        </section>
+
+
+        <section class="item">
+            <p>Élégance Cygne Cristal</p>
+            <img src="brinco.jpg" alt="joia">
+            <p>Preço: R$ 4.890,00</p>
+
+            <button onclick="adicionarAoCarrinho('Élégance Cygne Cristal', 4890, 'brinco.jpg')">
+                Adicionar ao Carrinho
+            </button>
+        </section>
+
+        
+        <section class="item">
+            <p>Montre Éclat Rosé Prestige</p>
+            <img src="relogio.jpg" alt="joia">
+            <p>Preço: R$ 12.700,00</p>
+
+            <button onclick="adicionarAoCarrinho('Montre Éclat Rosé Prestige', 12700, 'relogio.jpg')">
+                Adicionar ao Carrinho
+            </button>
+        </section>
+
+    </section>
+
+    
+    <section class="subtitulo">
+        <h3>Seu Carrinho</h3>
+    </section>
+
+    <section id="listaCarrinho"></section>
+
+    <h3 id="total"></h3>
+
+</main>
+
+<footer class="rodape">
+
+    <section class="rodape-container">
+
+        <section class="rodape-coluna">
+            <h2>Éclat d’Or</h2>
+            <p>Especialistas em joias de alta qualidade.</p>
+        </section>
+
+        <section class="rodape-coluna">
+            <h3>Links Rápidos</h3>
+
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="carrinho.html">Carrinho</a></li>
+            </ul>
+        </section>
+
+        <section class="rodape-coluna">
+            <h3>Contato</h3>
+            <p>📍 São Sebastião do Maranhão</p>
+            <p>📞 (33) 99999-9999</p>
+        </section>
+
+    </section>
+
+    <section class="rodape-final">
+        <p>© 2026 Éclat d’Or</p>
+        <p>Todos os direitos reservados.</p>
+        <p>Desenvolvido por: Leticia Ashley</p>
+    </section>
+
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
